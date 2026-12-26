@@ -1,0 +1,3 @@
+"comparison","overlap","A_size","B_size","universe","odds_ratio","p_value"
+"Luteal_UP vs Disease_DOWN",9,500,500,14151,0.491287694074829,0.99303141551794
+"Luteal_DOWN vs Disease_UP",3,500,500,14151,0.1597694411453,0.99999778245851

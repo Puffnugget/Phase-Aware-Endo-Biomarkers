@@ -1,0 +1,28 @@
+# OS / editor cruft
+.DS_Store
+._*
+.idea/
+
+# R session/project state
+.Rproj.user/
+.Rhistory
+.Rapp.history
+.RData
+.RDataTmp*
+
+# Large generated R data blobs
+Rdata/*.RData
+
+# Large generated CLUE query outputs
+Code/R/clue_info/clue/
+
+# Raw and processed input data (regenerate from public GEO accessions via
+# scripts in Code/R/preprocess/)
+Data/Raw/
+Data/Processed/*
+!Data/Processed/135485cleaning.py
+
+# Oversized generated result tables (regenerate from pipeline instead)
+results/phase1/GSE7305_ranked_all_disease_modules.csv
+results/phase1/GSE7305_ranked_by_maxDisease_kME.csv
+results/wgcna/GSE7305_geneInfo.csv
